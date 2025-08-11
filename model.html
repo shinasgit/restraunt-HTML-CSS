@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navbar with Background</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      background-color: rgba(255, 255, 255, 0.8);
+      position: absolute;
+      width: 100%;
+      z-index: 2;
+    }
+
+    .logo {
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    ul li {
+      cursor: pointer;
+    }
+
+    .hero {
+      height: 100vh;
+      background-image: url('https://via.placeholder.com/1500x800'); /* Replace with your image URL */
+      background-size: cover;
+      background-position: center;
+      position: relative;
+    }
+
+    .hero h1 {
+      position: absolute;
+      top: 50%;
+      left: 10%;
+      transform: translateY(-50%);
+      color: white;
+      font-size: 48px;
+      z-index: 1;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">Small Text</div>
+    <ul>
+      <li>Home</li>
+      <li>About</li>
+      <li>Menu</li>
+      <li>Contact</li>
+    </ul>
+  </nav>
+
+  <div class="hero">
+    <h1>Welcome</h1>
+  </div>
+
+</body>
+</html>
